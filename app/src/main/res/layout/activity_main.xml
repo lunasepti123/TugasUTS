@@ -15,14 +15,8 @@
         android:layout_marginBottom="24dp"
         android:text="Formulir Pendaftaran"
         android:textColor="#F44336"
-        android:textSize="24sp" />
-
-    <EditText
-        android:id="@+id/editFirstName"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Nama Depan"
-        android:inputType="textPersonName" />
+        android:textSize="24sp"
+        android:textStyle="bold" />
 
     <TextView
         android:layout_width="wrap_content"
@@ -41,30 +35,35 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
         android:orientation="horizontal"
-        android:weightSum="2">
+        android:weightSum="2"
+        android:layout_marginBottom="16dp">
 
         <!-- Kolom Nama Depan -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:layout_weight="1">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Nama Depan" />
 
+            <EditText
+                android:id="@+id/editFirstName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nama Depan"
+                android:inputType="textPersonName" />
         </LinearLayout>
-
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
+            android:orientation="vertical"
             android:layout_weight="1"
-            android:orientation="vertical">
+            android:layout_marginStart="8dp">
 
             <TextView
                 android:layout_width="wrap_content"
@@ -91,30 +90,30 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:inputType="textPassword" />
+        android:hint="Masukkan Password"
+        android:inputType="textPersonName" />
+
 
     <TextView
-        android:id="@+id/textView17"
+        android:id="@+id/textView5"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Ketik Ulang Password" />
+        android:text="Ketik Ulang Pasword" />
 
     <EditText
-        android:id="@+id/editTextText"
+        android:id="@+id/editTextText3"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:ems="10"
-        android:inputType="textPersonName"
-        android:text="Ketik Ulang Password" />
+        android:hint="Ketik Ulang Password"
+        android:inputType="textPersonName" />
 
     <Button
         android:id="@+id/btnCancel"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:backgroundTint="#4CAF50"
-        android:text="Kirim"
-        android:textColor="#B8F0E0E0"
-        android:textColorLink="#B10D0D" />
+        android:text="Kirim" />
 
     <Button
         android:id="@+id/btnSubmit"
@@ -129,14 +128,15 @@
         android:orientation="horizontal"></LinearLayout>
 
     <TextView
-        android:id="@+id/textView16"
+        android:id="@+id/textView3"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="TextView" />
 
-    <Button
-        android:id="@+id/button2"
+    <TextView
+        android:id="@+id/textView4"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        android:layout_height="wrap_content"
+        android:text="TextView" />
 
 </LinearLayout>
